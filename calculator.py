@@ -44,3 +44,6 @@ def percent(part: float, whole: float) -> float:
         raise ValueError("whole must not be zero")
     return (part / whole) * 100
 
+def square(a):
+    return multiply(a, a)
+
