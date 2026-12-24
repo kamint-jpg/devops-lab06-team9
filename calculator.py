@@ -19,6 +19,11 @@ def divide(a, b):
 def power(a, b):
     return a ** b
 
+
+def maximum(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return max(numbers)
 def factorial(n):
     if n < 0:
         raise ValueError("n ต้องไม่ติดลบ")
