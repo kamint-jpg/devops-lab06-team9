@@ -20,7 +20,15 @@ def power(a, b):
     return a ** b
 
 
+def average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return sum(numbers) / len(numbers)
+
+
+
 def percent(part: float, whole: float) -> float:
     if whole == 0:
         raise ValueError("whole must not be zero")
     return (part / whole) * 100
+
