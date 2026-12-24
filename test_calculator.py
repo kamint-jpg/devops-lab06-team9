@@ -1,11 +1,5 @@
 import pytest
-from calculator import add, subtract, multiply, divide, power ,maximum
-from calculator import add, subtract, multiply, divide, power, factorial
-from calculator import add, subtract, multiply, divide, power, percent
-
-from calculator import add, subtract, multiply, divide, power, average
-
-
+from calculator import add, subtract, times, divide, power, maximum, factorial, percent, average
 
 
 def test_add():
@@ -26,8 +20,8 @@ def test_divide_by_zero():
         divide(1, 0)
 
 
-def test_multiply():
-    assert multiply(4, 3) == 12
+def test_times():
+    assert times(4, 3) == 12
 
 
 def test_power():
