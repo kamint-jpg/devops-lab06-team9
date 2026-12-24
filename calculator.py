@@ -18,3 +18,9 @@ def divide(a, b):
 
 def power(a, b):
     return a ** b
+
+
+def percent(part: float, whole: float) -> float:
+    if whole == 0:
+        raise ValueError("whole must not be zero")
+    return (part / whole) * 100
