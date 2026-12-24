@@ -26,3 +26,8 @@ def factorial(n):
     for i in range(2, n + 1):
         result *= i
     return result
+
+def percent(part: float, whole: float) -> float:
+    if whole == 0:
+        raise ValueError("whole must not be zero")
+    return (part / whole) * 100
