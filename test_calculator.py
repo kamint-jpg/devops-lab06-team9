@@ -1,5 +1,5 @@
 import pytest
-from calculator import add, subtract, multiply, divide, power
+from calculator import add, subtract, multiply, divide, power, percent
 
 
 def test_add():
