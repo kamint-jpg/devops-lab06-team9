@@ -24,3 +24,23 @@ def maximum(numbers):
     if len(numbers) == 0:
         raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
     return max(numbers)
+def factorial(n):
+    if n < 0:
+        raise ValueError("n ต้องไม่ติดลบ")
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+def average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return sum(numbers) / len(numbers)
+
+
+
+def percent(part: float, whole: float) -> float:
+    if whole == 0:
+        raise ValueError("whole must not be zero")
+    return (part / whole) * 100
+
